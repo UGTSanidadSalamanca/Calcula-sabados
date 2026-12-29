@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora Sábados SACYL — UGT Sanidad Salamanca",
+  "description": "Calculadora orientativa del importe total a percibir por el Complemento de Atención Continuada Modalidad C Sábados (Decreto 30/2026) para trabajadores de SACYL y afiliados de UGT Sanidad Salamanca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
